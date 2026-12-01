@@ -1,0 +1,28 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Credenciales y configuración sensible
+.env
+.env.*
+!.env.example
+
+# Datos, modelos y respaldos locales
+/data/
+/artifacts/
+/reports/
+/CopiaBack/
+
+# Archivos grandes o derivados
+*.csv
+*.parquet
+*.pkl
+*.joblib
+
+# Archivos locales del editor
+.vscode/
+.idea/
